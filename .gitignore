@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+part2/.env
+part2/bonus/.env
+
+# Docker save archives & extracted layers (must NOT be committed or submitted)
+*.tar
+part1/secrets/leaky-layers/
+part1/secrets/safe-layers/
+
+# OS files
+.DS_Store
+Thumbs.db
