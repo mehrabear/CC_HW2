@@ -9,9 +9,9 @@ from __future__ import annotations
 import fcntl
 import os
 import tempfile
+from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Iterator
 
 MAX_NAME_LENGTH = 40
 
@@ -19,7 +19,7 @@ MAX_NAME_LENGTH = 40
 def _validate_name(name: str) -> str:
     """Validate and normalize a student name before touching the queue file."""
     if not isinstance(name, str):
-        raise ValueError("name must be a string")
+        raise ValueError("name must be a string")  # noqa: TRY004
     if "\n" in name or "\r" in name:
         raise ValueError("name must not contain newlines")
     cleaned = name.strip()
