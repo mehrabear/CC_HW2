@@ -1,0 +1,17 @@
+.git
+.gitignore
+tests/
+postman/
+site/
+tools/
+bonus/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.example
+README.md
+pytest.ini
+requirements-dev.txt
+compose.yaml
+nginx.conf

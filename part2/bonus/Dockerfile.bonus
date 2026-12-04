@@ -1,0 +1,12 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+COPY requirements-bonus.txt .
+RUN pip install --no-cache-dir -r requirements-bonus.txt
+COPY app_bonus/ ./app_bonus/
+
+EXPOSE 8000
+CMD ["python", "-m", "app_bonus.server"]
